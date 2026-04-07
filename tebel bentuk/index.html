@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Analisis Alur — Detektif Rumah Adat</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, sans-serif; background: #fff; padding: 24px; }
+  .slide { width: 100%; background: #fff; padding: 18px 20px 22px; }
+  .slide-header { display: flex; align-items: baseline; gap: 12px; margin-bottom: 14px; }
+  .slide-title { font-size: 17px; font-weight: 600; color: #111; }
+  .badge { font-size: 10px; font-weight: 500; padding: 3px 8px; border-radius: 4px; background: #E1F5EE; color: #0F6E56; display: inline-block; }
+  
+  /* Layout 6 Kolom yang Proporsional */
+  .col-headers { display: grid; grid-template-columns: 110px 1.3fr 1fr 1.2fr 1.3fr 1.7fr; gap: 12px; padding: 0 0 8px; border-bottom: 2px solid #ddd; }
+  .col-header { font-size: 11px; font-weight: 700; color: #444; text-transform: uppercase; letter-spacing: 0.5px; }
+  
+  .row { display: grid; grid-template-columns: 110px 1.3fr 1fr 1.2fr 1.3fr 1.7fr; gap: 12px; padding: 14px 0; border-bottom: 1px solid #eee; font-size: 11px; color: #333; line-height: 1.4; align-items: start; }
+  .cell { padding-right: 6px; }
+  .cell-muted { color: #444; }
+  
+  .phase-tag { display: inline-block; font-size: 9.5px; font-weight: 600; padding: 4px 6px; border-radius: 4px; color: #fff; white-space: nowrap; }
+  .phase-1 { background: #3366cc; }
+  .phase-2 { background: #dc3912; }
+  .phase-3 { background: #ff9900; }
+  .phase-4 { background: #109618; }
+  .phase-5 { background: #990099; }
+  
+  .tag-row { display: flex; flex-wrap: wrap; gap: 4px; }
+  .tag { font-size: 9.5px; padding: 3px 6px; border-radius: 3px; font-weight: 500; }
+  .tag-kognitif { background: #e8f0fe; color: #1967d2; }
+  .tag-motorik { background: #fce8e6; color: #c5221f; }
+  .tag-bahasa { background: #e6f4ea; color: #137333; }
+  .tag-SosialEmosi { background: #fef7e0; color: #b06000; }
+  .tag-meta { background: #f3e8fd; color: #681da8; }
+  .tag-kultural { background: #e0f2f1; color: #00695c; }
+  
+  .q { background: #f8f9fa; padding: 8px; border-left: 3px solid #ccc; font-size: 10.5px; margin-bottom: 6px; font-style: italic; color: #111; }
+  
+  .response-box { background: #fdfdfd; padding: 8px; border-radius: 4px; border: 1px solid #eaeaea; margin-bottom: 6px;}
+  .response-title { font-weight: 700; margin-bottom: 4px; font-size: 10px; text-transform: uppercase;}
+  .bernalar { color: #109618; border-left: 2px solid #109618; padding-left: 6px; }
+  .tidak-bernalar { color: #dc3912; border-left: 2px solid #dc3912; padding-left: 6px; }
+  
+  ul { padding-left: 14px; margin-top: 2px; }
+  li { margin-bottom: 5px; }
+</style>
+</head>
+<body>
+
+<div class="slide">
+  <div class="slide-header">
+    <div class="slide-title">Analisis Alur Pembelajaran & Penalaran Matematis — Detektif Rumah Adat</div>
+    <div class="badge">Aktivitas 1</div>
+  </div>
+
+  <div class="col-headers">
+    <div class="col-header">Tahap</div>
+    <div class="col-header">Kegiatan Guru &amp; Murid</div>
+    <div class="col-header">Integrasi Aspek</div>
+    <div class="col-header">Strategi Penalaran</div>
+    <div class="col-header">Contoh Pertanyaan Pemantik</div>
+    <div class="col-header">Contoh Respons Murid</div>
+  </div>
+
+  <!-- Baris 1 -->
+  <div class="row">
+    <div><span class="phase-tag phase-1">Gali & Eksplorasi Konteks</span></div>
+    <div class="cell">Guru menampilkan gambar rumah adat dan memancing diskusi. Murid mengamati, membandingkan, dan mengaitkan dengan pengalaman sehari-hari.</div>
+    <div>
+      <div class="tag-row">
+        <span class="tag tag-kognitif">Kognitif</span>
+        <span class="tag tag-bahasa">Bahasa</span>
+        <span class="tag tag-SosialEmosi">SosialEmosi</span>
+        <span class="tag tag-kultural">Kultural</span>
+      </div>
+    </div>
+    <div class="cell-muted"><strong>Koneksi Kontekstual:</strong><br>Mengamati fitur visual bangunan, membandingkan bentuk, dan mengaitkan dengan fungsinya di dunia nyata secara logis.</div>
+    <div>
+      <p class="q">"Atap Rumah Gadang tidak dibuat mendatar, melainkan membentuk sudut lancip di ujungnya. Secara matematis, mengapa bentuk miring bersudut lancip ini dipilih?"</p>
+    </div>
+    <div>
+      <div class="response-box">
+        <div class="response-title bernalar">Bernalar Matematis:</div>
+        <ul>
+            <li>"Karena sisi yang miring membuat air hujan cepat meluncur turun. Kalau mendatar, airnya akan tertahan."</li>
+            <li>"Bentuk dasar segitiga dengan sudut lancip membuat bangunan lebih tinggi tanpa harus melebarkan alasnya."</li>
+        </ul>
+      </div>
+       <div class="response-box">
+        <div class="response-title tidak-bernalar">Tidak Bernalar (Visual/Hafalan):</div>
+        <ul>
+            <li>"Karena dari sananya sudah begitu aturannya, Bu."</li>
+            <li>"Supaya bentuknya bagus dan mirip seperti tanduk kerbau."</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Baris 2 -->
+  <div class="row">
+    <div><span class="phase-tag phase-2">Muat Konten</span></div>
+    <div class="cell">Guru memandu identifikasi bentuk geometri &amp; posisi melalui rumah adat. Murid menyebutkan nama bentuk dan posisi berdasarkan arahan.</div>
+    <div>
+      <div class="tag-row">
+        <span class="tag tag-kognitif">Kognitif</span>
+        <span class="tag tag-bahasa">Bahasa</span>
+        <span class="tag tag-motorik">Motorik</span>
+        <span class="tag tag-kultural">Kultural</span>
+      </div>
+    </div>
+    <div class="cell-muted"><strong>Dekomposisi Visual:</strong><br>Mengidentifikasi komponen penyusun, memecah bentuk kompleks ke bentuk datar dasar, dan spasial (posisi).</div>
+    <div>
+      <p class="q">"Jika kita bongkar struktur Rumah Honai ini, bangun datar apa saja yang menyusunnya jika dilihat lurus dari depan?"</p>
+    </div>
+    <div>
+       <div class="response-box">
+        <div class="response-title bernalar">Bernalar Matematis:</div>
+        <ul>
+            <li>"Atapnya seperti setengah lingkaran karena melengkung teratur, lalu dindingnya persegi panjang karena ada garis tegak lurus."</li>
+            <li>"Gabungan, Pak. Atasnya busur lingkaran, bawahnya segi empat."</li>
+        </ul>
+      </div>
+       <div class="response-box">
+        <div class="response-title tidak-bernalar">Tidak Bernalar (Visual/Hafalan):</div>
+        <ul>
+            <li>"Bentuknya bulat sama panjang, Pak."</li>
+            <li>"Bentuk atap payung dan bentuk tembok batu."</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Baris 3 -->
+  <div class="row">
+    <div><span class="phase-tag phase-3">Buat Aktivitas</span></div>
+    <div class="cell">Murid bekerja kelompok sebagai "detektif": menandai bentuk, menentukan posisi, membandingkan, dan memberi alasan. Guru sebagai fasilitator.</div>
+    <div>
+      <div class="tag-row">
+        <span class="tag tag-kognitif">Kognitif</span>
+        <span class="tag tag-bahasa">Bahasa</span>
+        <span class="tag tag-SosialEmosi">SosialEmosi</span>
+        <span class="tag tag-motorik">Motorik</span>
+        <span class="tag tag-kultural">Kultural</span>
+      </div>
+    </div>
+    <div class="cell-muted"><strong>Klasifikasi &amp; Justifikasi:</strong><br>Menemukan pola, mengelompokkan bentuk berdasarkan atribut intrinsiknya (sifat matematika), dan merumuskan argumen.</div>
+    <div>
+      <p class="q">"Mengapa kelompok kalian membedakan bentuk atap Joglo dengan atap rumah biasa padahal sama-sama atap penutup rumah?"</p>
+    </div>
+    <div>
+        <div class="response-box">
+        <div class="response-title bernalar">Bernalar Matematis:</div>
+        <ul>
+            <li>"Karena atap Joglo tersusun dari trapesium di bawah dan limas di atas. Kalau atap biasa membentuk satu segitiga lurus."</li>
+            <li>"Atap biasa alas sejajarnya cuma satu, sedangkan atap joglo punya beberapa garis sejajar karena bertingkat."</li>
+        </ul>
+      </div>
+       <div class="response-box">
+        <div class="response-title tidak-bernalar">Tidak Bernalar (Visual/Hafalan):</div>
+        <ul>
+            <li>"Karena gambarnya beda, Pak. Yang Joglo lebih besar dan rumit."</li>
+            <li>"Karena namanya berbeda di buku teks."</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Baris 4 -->
+  <div class="row">
+    <div><span class="phase-tag phase-4">Ikuti Pemikiran Murid</span></div>
+    <div class="cell">Guru mendengarkan presentasi murid, menggali alasan di balik jawaban, menindaklanjuti dengan pertanyaan reflektif tanpa menghakimi.</div>
+    <div>
+      <div class="tag-row">
+        <span class="tag tag-kognitif">Kognitif</span>
+        <span class="tag tag-bahasa">Bahasa</span>
+        <span class="tag tag-SosialEmosi">SosialEmosi</span>
+        <span class="tag tag-meta">Metakognitif</span>
+      </div>
+    </div>
+    <div class="cell-muted"><strong>Pembuktian Empiris:</strong><br>Mengevaluasi argumen, merevisi pemikiran, dan melakukan pembuktian logis terhadap sifat bangun datar.</div>
+    <div>
+      <p class="q">"Kalian menyebutkan bahwa jendela ini bentuknya persegi, bukan persegi panjang. Bagaimana cara membuktikannya secara matematika?"</p>
+    </div>
+     <div>
+        <div class="response-box">
+        <div class="response-title bernalar">Bernalar Matematis:</div>
+        <ul>
+            <li>"Kami mengukur keempat sisinya pakai penggaris, ternyata sisi mendatar dan tegaknya sama-sama 5 cm. Persegi harus sama semua sisinya."</li>
+            <li>"Kami melipat gambar jendelanya secara diagonal, dan ujung-ujungnya bertemu pas."</li>
+        </ul>
+      </div>
+       <div class="response-box">
+        <div class="response-title tidak-bernalar">Tidak Bernalar (Visual/Hafalan):</div>
+        <ul>
+            <li>"Kelihatan dari matanya gitu, Pak. Kan bentuknya memang kotak."</li>
+            <li>"Karena kotak itu ya bahasa lainnya persegi, Pak."</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Baris 5 -->
+  <div class="row">
+    <div><span class="phase-tag phase-5">Rayakan &amp; Akhiri</span></div>
+    <div class="cell">Murid mengikuti pameran mini hasil kerja, melakukan refleksi, dan menyimpulkan makna. Guru memberi penguatan dan apresiasi.</div>
+    <div>
+      <div class="tag-row">
+        <span class="tag tag-kognitif">Kognitif</span>
+        <span class="tag tag-bahasa">Bahasa</span>
+        <span class="tag tag-SosialEmosi">SosialEmosi</span>
+        <span class="tag tag-kultural">Kultural</span>
+      </div>
+    </div>
+    <div class="cell-muted"><strong>Generalisasi / Kesimpulan:</strong><br>Merefleksikan proses, mensintesis konsep, dan menarik kesimpulan rasional terkait hubungan geometri dan kehidupan nyata.</div>
+    <div>
+      <p class="q">"Kesimpulan matematis apa yang bisa kita ambil tentang penggunaan bangun datar pada berbagai rumah adat?"</p>
+    </div>
+     <div>
+        <div class="response-box">
+        <div class="response-title bernalar">Bernalar Matematis:</div>
+        <ul>
+            <li>"Setiap bentuk geometri punya sifat khusus. Segitiga dipakai di atap supaya air mengalir, persegi panjang dipakai di dinding agar ruangan luas."</li>
+            <li>"Gabungan beberapa bentuk datar bisa menciptakan bangunan 3D yang kuat menyesuaikan alam."</li>
+        </ul>
+      </div>
+       <div class="response-box">
+        <div class="response-title tidak-bernalar">Tidak Bernalar (Visual/Hafalan):</div>
+        <ul>
+            <li>"Semua rumah adat itu pasti ada bentuk geometrinya."</li>
+            <li>"Orang zaman dulu ternyata pintar menggambar matematika."</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  
+  <div style="margin-top: 15px; font-size: 11.5px; background-color: #fef7e0; padding: 12px; border-radius: 6px; border: 1px solid #f2e2a9; color: #553300; line-height: 1.5;">
+      <strong>Catatan Penting bagi Fasilitator:</strong><br>
+      Apabila murid memberikan jawaban <strong>[Tidak Bernalar]</strong>, fasilitator tidak boleh langsung membenarkan atau menyalahkan (<em>menghindari Efek Topaze</em>). Lakukan <strong>Devolusi Masalah</strong>. Misalnya, ketika murid menjawab <em>"Kelihatan dari matanya bentuknya kotak"</em>, balas dengan: <em>"Tebakan yang bagus! Nah, jika tidak boleh hanya dilihat, alat ukur apa yang bisa kamu gunakan untuk membuktikan bahwa sisi-sisinya benar-benar seukuran?"</em>
+  </div>
+
+</div>
+
+</body>
+</html>
